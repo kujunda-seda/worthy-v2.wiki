@@ -3,13 +3,15 @@
 ## Project organization
 
 1. A master version of the project is stored on the GitHub service. The official repository name is "Worthy v.2"
-2. The official repository is owned by Kujunda Seda OÜ - a design bureau, based in Tallinn, Estonia.
-3. The official repository is the single _source of truth_ for the project.
+1. The official repository is owned by Kujunda Seda OÜ - a design bureau, based in Tallinn, Estonia.
+1. The official repository is the single _source of truth_ for the project.
+1. All other communications related to the project (phone calls, meetings, Slack, emails etc.) are considered secondary. The results of such communications must be saved either as project issues or in project documentation. 
 
 ## Documentation rules
 
 1. All project documentation must be stored in GitHub wiki.
-2. The only exception to the rule above is the default README.md file, which is stored in the repository root and aims to give an overview of the project to outside users.
+1. The only exception to the rule above is the default README.md file, which is stored in the repository root and aims to give an overview of the project to outside users.
+1. All project documentation must be in English
 
 ## Issues and milestones
 
