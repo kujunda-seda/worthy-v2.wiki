@@ -12,11 +12,13 @@
 - must be merged via PR,
 - with a non-self review.
 
-## Branch names:
+## Branch names
 `master` - code version currently in production
 
 `develop` - completed code under testing
 
 `task-name` - feature branch, created for any logical piece of the project (issue/task)
+
+***
 
 _Note:_ `develop` branch is not used until the code is tested or issues are combined for production deploy. Currently `task-name` branches should be merged into `master` with rule set #3.
