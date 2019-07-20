@@ -1,4 +1,4 @@
-# Worthy v.2 wiki
+# Worthy v.2 Wiki
 
 This wiki is used to store all documentation for the Worthy v.2 project
 
