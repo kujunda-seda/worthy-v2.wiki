@@ -1,1 +1,1 @@
-Copyright © Kujunda Seda OÜ, 2019
+Copyright 2019 © Kujunda Seda OÜ
