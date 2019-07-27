@@ -1,16 +1,16 @@
 ## Rule sets
 
-1. One cannot directly push to `master`
+1. One cannot directly push to `master` and `develop` branches
 
 2. Changes to `master`:
-- should originate from `develop`,
+- should originate as a merge from `develop`,
 - must be production-ready,
-- only occur with a release,
-- and are merged via PR.
+- only occur with a release.
 
 3. Changes to `develop` branch:
 - must be merged via PR,
-- with a non-self review.
+- with a non-self review,
+- should be merged with squashed commits option.
 
 ## Branch names
 `master` - code version currently in production
