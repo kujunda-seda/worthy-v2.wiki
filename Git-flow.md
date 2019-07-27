@@ -1,6 +1,6 @@
 ## Rule sets
 
-1. One cannot directly push to `master` and `develop` branches
+1. One cannot directly push to `master` and `develop` branches.
 
 2. Changes to `master`:
 - should originate as a merge from `develop`,
