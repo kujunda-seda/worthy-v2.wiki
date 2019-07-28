@@ -31,6 +31,11 @@
 - after that `git push`
 
 9. Go to GitHub repository and add a pull request to merge your `task-name` branch into `develop`
+- on main repository page `Your recently pushed branches:` > `Compare & pull request`
+- or go to your `task-name` branch and right to branch name `New pull request`
+- choose base branch `develop`
+- leave a comment
+- press `Create pull request` button.
 
 ## Rule sets
 
