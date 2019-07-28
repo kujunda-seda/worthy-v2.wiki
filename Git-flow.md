@@ -27,8 +27,8 @@
 `git commit -m "meaningful message"`
 
 8. Push your commit to remote repository
-- first time to add tracking: `git push -u origin task-name`
-- after that: `git push`
+- first time to set up remote tracking `git push -u origin task-name`
+- after that `git push`
 
 9. Go to GitHub repository and add a pull request to merge your `task-name` branch into `develop`
 
