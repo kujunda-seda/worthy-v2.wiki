@@ -37,29 +37,23 @@
 - leave a comment
 - press `Create pull request` button.
 
-10. Wait for the repository owner to review your pull request.
+10. Non-submitter admin reviews open pull request by choosing `Review changes` > `Approve` > `Submit review` after he checked the following:
+- changes are not destructive
+- feature branch can only be merged into `develop`
 
-## Rule sets
+11. Any admin afterwards can `Squash and merge` the request
 
-1. One cannot directly push to `master` and `develop` branches.
+12. After the branch is merged it can be safely deleted with `Delete branch` on the same page. If merged branch requires further changes/review it can be left active and deleted later when no longer needed.
 
-2. Changes to `master`:
-- should originate as a merge from `develop`,
-- must be production-ready,
-- only occur with a release.
+13. Release feature-list and known issues are documented into `documentation/release-notes-x.x.md` file from changes in `develop` that are ready to go into production.
 
-3. Changes to `develop` branch:
-- must be merged via PR,
-- with a non-self review,
-- should be merged with squashed commits option.
+14. Pull request from `develop` into `master` is submitted and approved using the flow from steps 9-11.
 
-## Branch names
+15. Code is deployed to production automatically.
+
+## Branch names and meaning
 `master` - code version currently in production
 
-`develop` - completed code under testing
+`develop` - completed code under integration testing (feature branch should be tested before merged into develop)
 
 `task-name` - feature branch, created for any logical piece of the project (issue/task)
-
-***
-
-_Note:_ `develop` branch is not used until the code is tested or issues are combined for production deploy. Currently `task-name` branches should be merged into `master` with rule set #3.
