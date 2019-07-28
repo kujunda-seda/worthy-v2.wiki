@@ -1,28 +1,34 @@
 ## Contribution Flow
 
 1. Go to your local cloned repository folder. If it's the first time you clone a repo consult [GitHub documentation](https://help.github.com/en/articles/cloning-a-repository).
+
 `cd ~/repo-path/Worthy-v2`
 
 2. Check out to branch `develop`
+
 `git checkout develop`
 
 3. Pull current version
+
 `git pull`
 
 4. Create a new branch from develop with a name relevant to your task `task-name` and checkout at it
+
 `git checkout -b task-name`
 
 5. Perform your task modifying, adding or deleting files in a local repository
 
 6. Add all changes including newly added non-tracked files to commit
+
 `git add -A`
 
 7. Commit your changes with a meaningful message
+
 `git commit -m "meaningful message"`
 
 8. Push your commit to remote repository
-first time to add tracking: `git push -u origin task-name`
-after that: `git push`
+- first time to add tracking: `git push -u origin task-name`
+- after that: `git push`
 
 9. Go to GitHub repository and add a pull request to merge your `task-name` branch into `develop`
 
