@@ -45,6 +45,7 @@
 
 12. After the branch is merged it can be safely deleted with `Delete branch` on the same page. If merged branch requires further changes/review it can be left active and deleted later when no longer needed.
 
+## Release Flow
 13. Release feature-list and known issues are documented into `documentation/release-notes/release-notes-x.x.md` file from changes in `develop` that are ready to go into production.
 
 14. Pull request from `develop` into `master` is submitted and approved using the flow from steps 9-11.
