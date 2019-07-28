@@ -37,6 +37,8 @@
 - leave a comment
 - press `Create pull request` button.
 
+10. Wait for the repository owner to review your pull request.
+
 ## Rule sets
 
 1. One cannot directly push to `master` and `develop` branches.
