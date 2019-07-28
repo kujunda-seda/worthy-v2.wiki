@@ -39,7 +39,7 @@
 
 10. Non-submitter admin reviews open pull request by choosing `Review changes` > `Approve` > `Submit review` after he checked the following:
 - changes are not destructive
-- feature branch can only be merged into `develop`
+- feature branch is being merged into `develop`
 
 11. Any admin afterwards can `Squash and merge` the request
 
