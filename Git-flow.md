@@ -18,9 +18,9 @@
 
 5. Perform your task modifying, adding or deleting files in a local repository
 
-6. Add all changes including newly added non-tracked files to commit
-
-`git add -A`
+6. Add all changes including newly added non-tracked files to commit (empty folders will not be included)
+- adding a non-empty `new-folder` requires explicit addition: `git add new-folder`
+- to add all files (including in folders): `git add -A`
 
 7. Commit your changes with a meaningful message
 
